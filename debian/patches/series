@@ -2,3 +2,4 @@ fix_documentation_path.patch
 no-install-pdf
 desktop-main-category
 lib-udev-rules
+0004-Resolve-CVE-2025-34457.patch

@@ -1,8 +1,10 @@
-direwolf (1.7+dfsg-2deepin1) unstable; urgency=medium
+direwolf (1.7+dfsg-2+deb13u1) trixie; urgency=medium
 
-  * Strip t64
+  * Backport patch 0004-Resolve-CVE-2025-34457.patch from unstable
+    - Fixes CVE-2025-34457 KISS Stack Buffer Overflow
+  * Closes: #1123925
 
- -- Cryolitia <cryolitia@deepin.org>  Tue, 18 Feb 2025 16:06:08 +0100
+ -- Dave Hibberd <hibby@debian.org>  Mon, 29 Dec 2025 15:58:09 +0000
 
 direwolf (1.7+dfsg-2) unstable; urgency=medium
 
